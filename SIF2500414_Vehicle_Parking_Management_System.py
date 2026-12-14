@@ -40,7 +40,7 @@ def park_vehicle():
 
     if vehicle_type not in ["Bike", "Car", "Van"]:
         print  ("Invalid Vehicle Type!")
-        print  ("try again")
+        print ("try again")
         return
 
     try:
