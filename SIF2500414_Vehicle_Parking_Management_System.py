@@ -39,13 +39,14 @@ def park_vehicle():
     vehicle_type = input("Enter Vehicle Type (Bike/Car/Van): ").capitalize()
 
     if vehicle_type not in ["Bike", "Car", "Van"]:
-        print("Invalid Vehicle Type!")
+        print  ("Invalid Vehicle Type!")
+        print  ("try again")
         return
 
     try:
         hours = int(input("Enter Parking Hours: "))
         if hours <= 0:
-            print("Hours must be greater than zero!")
+            print ("Hours must be greater than zero!")
             return
     except ValueError:
         print("Invalid hours!")
